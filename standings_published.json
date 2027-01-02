@@ -1,11 +1,11 @@
 {
-  "hash": "4bf33cea4d999e22e090e9aeee1562c196dabd941064c670967980dbdb8bdf8c",
+  "hash": "935e7c037c0b16b08b68f88ebffeabc7b328bea6233e182d4f332969a2ed7ff3",
   "sent": [
     "nhl_divisions_east",
     "nhl_divisions_west",
     "nhl_standings_east",
     "nhl_standings_west"
   ],
-  "standings_date": "2026-12-31",
-  "published_at": "2027-01-01T06:16:22+00:00"
+  "standings_date": "2027-01-01",
+  "published_at": "2027-01-02T06:16:13+00:00"
 }
